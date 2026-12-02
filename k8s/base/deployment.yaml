@@ -37,7 +37,7 @@ spec:
               app.kubernetes.io/name: devops-app
       containers:
         - name: devops-app
-          image: ghcr.io/vantrangradion/devops-app:7fe390b33847fcd12280367ea29c5f54e853b0e6
+          image: ghcr.io/vantrangradion/devops-app:7693d67a5096aae392a1e42a59f235920265a489
           ports:
             - name: http
               containerPort: 8080
